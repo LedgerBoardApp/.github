@@ -1,0 +1,13 @@
+{
+  "name": "ledgerboard-community",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "assets:export": "node scripts/export-assets.mjs",
+    "test": "node --test",
+    "check:links": "node scripts/check-public-links.mjs"
+  },
+  "devDependencies": {
+    "sharp": "0.34.5"
+  }
+}

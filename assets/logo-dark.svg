@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title"><title id="title">LedgerBoard</title><rect width="256" height="256" fill="#17202a"/>
+  <rect x="40" y="48" width="176" height="160" rx="24" fill="none" stroke="#f7faf9" stroke-width="12"/>
+  <path d="M99 64v128M157 64v128" fill="none" stroke="#f7faf9" stroke-width="8"/>
+  <rect x="55" y="76" width="29" height="18" rx="4" fill="#f7faf9"/>
+  <rect x="113" y="112" width="29" height="18" rx="4" fill="#f7faf9"/>
+  <rect x="172" y="148" width="29" height="18" rx="4" fill="#e94b35"/></svg>
