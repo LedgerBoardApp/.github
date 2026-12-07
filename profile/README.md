@@ -31,6 +31,7 @@ promise unlimited hosted infrastructure.
 
 | Resource | Link |
 | --- | --- |
+| Website and project updates | [ledgerboard.app landing page](https://ledgerboard.app) |
 | Install the extension | [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ricky-g.ledgerboard) |
 | Source and quick start | [LedgerBoard repository](https://github.com/Ricky-G/ledgerboard) |
 | Documentation and agent contract | [Board standards](https://github.com/Ricky-G/ledgerboard/blob/main/BOARD-STANDARDS.md) |
@@ -43,6 +44,6 @@ promise unlimited hosted infrastructure.
 | Community and graphics | [LedgerBoardApp/.github](https://github.com/LedgerBoardApp/.github) |
 
 LedgerBoardApp is the new organization home. The product repository remains at
-its current address until the transfer is verified. The planned canonical
-website is `https://ledgerboard.app`; it is not advertised as a live app until
-domain ownership, Pages, and HTTPS checks are complete.
+its current address until the transfer is verified. Our canonical website is
+live at [ledgerboard.app](https://ledgerboard.app). The hosted web application is coming soon;
+use the extension or the standalone offline client today.

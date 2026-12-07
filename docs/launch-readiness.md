@@ -11,36 +11,48 @@ Private account and recovery records stay outside public source control.
 | --- | --- | --- |
 | Public profile repository | Verified public via GitHub API on 2026-12-07; profile content awaits merge | Repository maintainer |
 | Security baseline | [Ricky-G/ledgerboard#135](https://github.com/Ricky-G/ledgerboard/issues/135) closed; owners must confirm continuing compliance | Organization owner |
-| Domain and HTTPS | Pending [Ricky-G/ledgerboard#132](https://github.com/Ricky-G/ledgerboard/issues/132); do not advertise a live app | Domain owner |
+| Domain and HTTPS | Verified 2026-12-07: Pages built, custom domain bound, approved apex/www certificate and enforced HTTPS; live landing page, not hosted app | Domain owner |
 | Product transfer | Pending [Ricky-G/ledgerboard#136](https://github.com/Ricky-G/ledgerboard/issues/136); destination repository unavailable on 2026-12-07 | Organization owner |
 | Canonical link migration | Pending [Ricky-G/ledgerboard#130](https://github.com/Ricky-G/ledgerboard/issues/130) | Product maintainer |
-| Avatar and social image | Reproducible original kit prepared; upload and review pending | Organization owner |
+| Avatar and social image | Uploaded tracked avatar and repository social preview on 2026-12-07; GitHub confirmed avatar update and displayed social preview | Organization owner |
 | Signed-out/narrow profile | Pending merge and public rendering | Repository maintainer |
-| Private reporting and moderation | Pending owner verification of routes | Organization owner |
+| Private reporting and moderation | Private vulnerability reporting enabled in profile and product repositories; private GitHub conduct reporting route retained | Organization owner |
 
 ## Owner-only settings
 
-- [x] Set display name to **LedgerBoard** and public description to
+- [x] Set public display name and description. Current display name is
+  **LedgerBoardApp**, and description is
   **Local-first Markdown Kanban for VS Code and the web. Your files stay yours.**
   Applied and read back through the authenticated organization API on 2026-12-07;
-  website remains unset.
-- [ ] Upload `assets/avatar.png` in organization settings. Inspect the circular
+  display name subsequently updated by the owner; website verified below.
+- [x] Upload `assets/avatar.png` in organization settings. Inspect the circular
   crop and recognition at 32 and 64 pixels. Upload `assets/social-preview.png`
   in this repository's social preview settings; do not assume GitHub supports
   an organization-wide banner or social-preview field.
-- [ ] After domain ownership, Pages, HTTPS, redirects, and verification pass,
-  set the organization website to `https://ledgerboard.app`.
-- [ ] Review public contact email, social links, member visibility, and sponsorship.
+  Uploaded both on 2026-12-07; avatar success message and saved social preview
+  inspected in GitHub settings.
+- [x] After domain ownership, Pages, HTTPS, redirects, and verification pass,
+  set the organization website to `https://ledgerboard.app`. Applied and read
+  back via the organization API on 2026-12-07; community repository homepage
+  is set to the same URL.
+- [x] Review public contact email, social links, member visibility, and sponsorship.
   Publish only an authorized project contact; leave optional fields empty if none
   exists. Do not publish private maintainer addresses or enable sponsorship without
   a confirmed funding destination and policy.
-- [ ] Verify the domain through GitHub's organization verification flow. Keep DNS
+  No public email, social identity, or sponsorship destination was added.
+  Existing private member visibility is unchanged.
+- [x] Verify the domain through GitHub's organization verification flow. Keep DNS
   verification ownership and registrar renewal/recovery in the private owner record.
+  Domain setup completed separately under
+  [Ricky-G/ledgerboard#132](https://github.com/Ricky-G/ledgerboard/issues/132);
+  Pages API confirms `ledgerboard.app`, approved apex/www certificate, and HTTPS.
 - [ ] Confirm multiple recoverable owners, enforced 2FA, least-privilege app/token
   access, recovery codes, registrar recovery, and an emergency owner access path.
   Store actual identities and codes privately; this checklist stores roles only.
-- [ ] Enable private vulnerability reporting for each appropriate repository and
-  verify the visible reporting route. Confirm conduct reporting and appeal routes.
+- [x] Enable private vulnerability reporting for each appropriate repository.
+  Read-only API checks confirm it is enabled in the profile and product repositories.
+  Conduct guidance uses GitHub's private content reporting, not an unstaffed mailbox;
+  actual inherited public surfaces are checked after publication below.
 - [x] Set this repository's description to **LedgerBoard organization profile,
   brand assets, and community guidance** and topics to `ledgerboard`, `community`,
   `markdown`, `local-first`. Applied and verified via the repository and topics APIs
@@ -54,14 +66,16 @@ Private account and recovery records stay outside public source control.
 - [ ] Merge this profile so `profile/README.md` and its absolute raw image URL
   exist on the public default branch. Relative links in an organization profile
   can resolve against the organization rather than the source repository.
-- [ ] Verify the existing Marketplace publisher/item identity before changing it.
+- [x] Verify the existing Marketplace publisher/item identity before changing it.
   A repository transfer does not transfer the extension's publisher identity.
+  Existing `ricky-g.ledgerboard` listing responds HTTP 200; identity unchanged.
 - [ ] After transfer, replace product GitHub links in all Markdown and issue-template
   configuration with the verified `LedgerBoardApp/ledgerboard` paths. Check source,
   changelog, documentation, contribution, support, discussions, private security
   reporting, and filtered roadmap links, not just the repository redirect.
-- [ ] Once the domain gate passes, turn the intended website into a live profile
-  link and remove the pre-launch wording. Do not publish temporary personal domains.
+- [x] Once the domain gate passes, turn the intended website into a live profile
+  link and remove the pre-launch domain wording. The website is explicitly a
+  landing page and the hosted web application remains coming soon.
 - [ ] Run `npm ci`, `npm test`, and `npm run check:links`; record exact commands,
   date, and result. Before merge, new default-branch URLs are expected to fail and
   must be recorded as pending, never silently accepted as successful links.
@@ -123,9 +137,27 @@ The host's default npm command shell could not resolve Node for scripts;
 also ran directly under the checksum-verified Node 22 executable. This does not
 change contributor commands or the Linux CI configuration.
 
-Signed-out organization rendering, mobile GitHub layout, real inheritance UI,
-avatar/social upload, final canonical links, domain verification, and pinning
-remain pending owner execution after merge, transfer, and domain readiness.
+## Domain-ready publication follow-up
+
+On 2026-12-07, the domain owner confirmed readiness. Fresh checks found apex
+and `www` both reach `https://ledgerboard.app/` with HTTP 200; Pages reports
+`built`, the custom domain bound, `https_enforced: true`, and an approved
+certificate for both names. The page says the web application is coming soon.
+The profile links this landing page without claiming the hosted client is available.
+
+Organization website and community repository homepage were applied and read back.
+The tracked avatar was uploaded and GitHub confirmed the profile picture update;
+the tracked social preview was uploaded and inspected in repository settings.
+No private contact information, recovery settings, funding destination, or
+product policy was changed.
+
+The destination product repository still returns HTTP 404. Working source,
+support, roadmap, and policy links therefore remain at the existing product
+repository until its separate transfer is complete.
+
+Signed-out organization rendering, mobile GitHub layout, actual inheritance
+surfaces, and community pinning are checked after this profile is merged.
+Final product links and product-first pinning remain blocked only by transfer.
 The GFM API and resized images are not substitutes for those launch checks.
 For each remaining gate record date, role, exact command or UI check, result,
 and public evidence where safe. Do not record credentials, recovery codes,

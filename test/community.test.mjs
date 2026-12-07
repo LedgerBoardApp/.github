@@ -51,13 +51,15 @@ test('essential text and graphical-object colors meet documented thresholds', ()
   assert.ok(contrast(colors.dark, colors.accent) >= 3);
 });
 
-test('profile distinguishes planned hosting and retains gated destination wording', async () => {
+test('profile links the live landing page without promising a hosted app or transferred product', async () => {
   const profile = await readFile(path.join(root, 'profile', 'README.md'), 'utf8');
   assert.match(profile, /not shipping capabilities/);
   assert.match(profile, /does not\s+promise unlimited hosted infrastructure/);
-  assert.match(profile, /not advertised as a live app/);
+  assert.match(profile, /landing page/);
+  assert.match(profile, /web application is coming soon/);
+  assert.match(profile, /until the transfer is verified/);
   assert.ok(references(profile).filter(ref => ref.target.includes('github.com/Ricky-G/ledgerboard')).length >= 8);
-  assert.ok(!references(profile).some(ref => ref.target.startsWith('https://ledgerboard.app')));
+  assert.ok(references(profile).some(ref => ref.target === 'https://ledgerboard.app'));
 });
 
 test('default guidance defers to product-specific security, contribution and support policies', async () => {

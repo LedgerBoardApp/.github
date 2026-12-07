@@ -5,6 +5,8 @@ This public repository contains the [organization overview](profile/README.md),
 It does not contain a copy of the product.
 
 The product currently lives at [Ricky-G/ledgerboard](https://github.com/Ricky-G/ledgerboard).
+The canonical website is [ledgerboard.app](https://ledgerboard.app), currently a
+landing page rather than the hosted web application.
 Repository-specific policies take precedence over these organization defaults.
 See [launch readiness](docs/launch-readiness.md) for the gated transfer, domain,
 profile settings, and owner-only recovery steps.
