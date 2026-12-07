@@ -21,10 +21,10 @@ Private account and recovery records stay outside public source control.
 ## Owner-only settings
 
 - [x] Set public display name and description. Current display name is
-  **LedgerBoardApp**, and description is
+  **LedgerBoard**, and description is
   **Local-first Markdown Kanban for VS Code and the web. Your files stay yours.**
-  Applied and read back through the authenticated organization API on 2026-12-07;
-  display name subsequently updated by the owner; website verified below.
+  Applied and verified through the organization settings UI on 2026-12-07;
+  website verified below.
 - [x] Upload `assets/avatar.png` in organization settings. Inspect the circular
   crop and recognition at 32 and 64 pixels. Upload `assets/social-preview.png`
   in this repository's social preview settings; do not assume GitHub supports
@@ -130,7 +130,7 @@ Pre-launch checks on 2026-12-07, performed by the repository maintainer:
 | GitHub Markdown API, GFM mode | Passed: product heading, resource table, and image alt text render |
 | Graphic inspection | Avatar at 512 and 32 pixels; banner at 1280 and 375 pixels; light logo and social preview inspected; legible and unclipped |
 | Product policy inventory via GitHub contents API | CONTRIBUTING, SECURITY, SUPPORT, product issue forms/config, and PR template exist; product files untouched |
-| Organization/repository metadata API readback | Public repository, display name, description, and topics verified; organization website remains unset |
+| Organization/repository metadata API readback | Public repository, display name, description, topics, and live organization website verified |
 
 The host's default npm command shell could not resolve Node for scripts;
 `npm test` passed via a PowerShell shell override, and checks above
