@@ -1,53 +1,79 @@
 # LedgerBoard brand kit
 
-The original mark shows three ledger lanes and a card progressing through them.
-It is independent of third-party product logos. The accompanying geometric
-LEDGERBOARD wordmark uses original 5x7 letter shapes, not an installed font.
-The product name also appears as real text in the organization README for
-screen readers and narrow layouts.
+The primary mark is the exact icon used by the shipped VS Code extension.
+[`assets/source/extension-icon.png`](source/extension-icon.png) is copied
+byte-for-byte from
+[`LedgerBoardApp/ledgerboard` at `main:images/icon.png`](https://github.com/LedgerBoardApp/ledgerboard/blob/main/images/icon.png),
+which `package.json` declares in the Marketplace-facing `icon` field. The mark
+is not redrawn or recolored in this kit. It remains subject to the
+[product's license](https://github.com/LedgerBoardApp/ledgerboard/blob/main/LICENSE).
 
-## Sources, exports, and license
+The wordmark is Manrope 700, a contemporary sans serif licensed under the
+[SIL Open Font License 1.1](source/OFL-Manrope.txt). The tracked
+[font source](source/Manrope-Variable.ttf) is converted to inspectable SVG path
+data in [`wordmark.json`](source/wordmark.json), so exports contain no live text,
+system-font lookup, external font, or network request.
 
-[The source generator](../scripts/export-assets.mjs) defines every shape, letter,
-color, and export size. Run `npm ci` then `npm run assets:export`; commit the
-generated SVG and PNG pairs. No paid fonts, font files, external images, or
-network resources are used. Node and the locked Sharp renderer reproduce the
-exports. Tests compare decoded pixels rather than platform-specific PNG encoding.
+## Reproducible sources and exports
+
+[`scripts/export-assets.mjs`](../scripts/export-assets.mjs) embeds the tracked
+canonical PNG and generated Manrope paths, then writes every SVG and PNG pair.
+Run Node 22 and `npm ci`, then:
+
+```powershell
+npm run assets:export
+```
+
+To regenerate the wordmark outlines after an intentional font, weight, spacing,
+or wording change, install the pinned development-only font tool and run:
+
+```powershell
+python -m pip install -r scripts/requirements-assets.txt
+python scripts/export-wordmark.py
+npm run assets:export
+```
+
+Commit the tracked font, license, outline JSON, SVG, and PNG changes together.
+The test suite verifies the canonical icon hash and dimensions, safe SVG
+structure, export dimensions, and decoded PNG pixels rather than
+platform-specific PNG byte encoding.
 
 | Asset | Export size | Use |
 | --- | --- | --- |
-| [Avatar](avatar.png) / [SVG](avatar.svg) | 512 x 512 | Organization avatar; also inspect at 32 x 32 |
-| [Dark logo](logo-dark.png) / [SVG](logo-dark.svg) | 256 x 256 | Dark surfaces |
-| [Light logo](logo-light.png) / [SVG](logo-light.svg) | 256 x 256 | Light surfaces |
-| [Banner](banner.png) / [SVG](banner.svg) | 1280 x 320 | Embedded README image, not a GitHub account banner setting |
+| [Avatar](avatar.png) / [SVG](avatar.svg) | 512 x 512 | Organization avatar; inspect the circular crop at 32 and 64 pixels |
+| [Dark logo](logo-dark.png) / [SVG](logo-dark.svg) | 256 x 256 | Canonical product logo on dark surfaces |
+| [Light logo](logo-light.png) / [SVG](logo-light.svg) | 256 x 256 | Canonical product logo with a light-surface filename |
+| [Banner](banner.png) / [SVG](banner.svg) | 1280 x 320 | Organization README image, not an account-banner setting |
 | [Social preview](social-preview.png) / [SVG](social-preview.svg) | 1280 x 640 | Repository social preview upload |
 
-This original artwork and its source are MIT licensed under [LICENSE](../LICENSE).
-There is no third-party artwork or font attribution required for these assets.
-LedgerBoard's product is independently MIT licensed by its existing contributors;
-this kit does not relicense their work. A copyright license is not endorsement
-or permission to impersonate the project.
+The banner and social preview keep a native 256 x 256 copy of the canonical icon.
+The avatar scales that same file to remain recognizable in GitHub's small
+circular crop. Do not redraw, rotate, recolor, distort, or add effects to the icon.
 
 ## Color and usage
 
 | Color | Value | Role |
 | --- | --- | --- |
-| Ink | `#17202a` | Dark background and light-mode mark |
-| Paper | `#f7faf9` | Light background and dark-mode mark |
-| Slate | `#829298` | Reserved secondary palette; not small text |
-| Coral | `#e94b35` | Progress card accent; never the sole status signal |
+| Ink | `#17202a` | Canonical icon background and dark presentation surface |
+| Paper | `#f7f9f7` | Canonical icon highlight and wordmark on ink |
+| Slate | `#829197` | Canonical icon panel color |
+| Coral | `#e24a35` | Canonical icon progress accent |
 
 Ink/paper exceeds WCAG AAA's 7:1 text threshold. Coral/ink exceeds 3:1 for
-graphical objects. Coral/paper is not used for essential small text. The
-accent's position and shape distinguish it even without color.
+graphical objects. Keep clear space equal to at least 12.5% of the icon's width.
+Use the complete PNGs for GitHub uploads. Use the SVGs as inspectable, web-safe
+sources and the original Marketplace icon for the mark itself.
 
-Keep at least 32 units of clear space in a 256-unit mark canvas. Avatar content
-stays within the central circle-safe region. Do not crop, stretch, rotate,
-recolor arbitrarily, add third-party brand elements, or use the mark to imply
-Microsoft, VS Code, or another vendor endorsement. Use the complete PNG for
-GitHub uploads; SVG is the editable/web-safe source. Do not use pixel wordmarks
-at tiny sizes: use the mark alone below 160 pixels of available width.
+The organization-specific exports and Manrope outlines are MIT licensed by this
+repository under [LICENSE](../LICENSE); the canonical icon remains governed by
+the product license linked above, and Manrope remains governed by its OFL. A
+copyright license is not endorsement or permission to impersonate the project.
 
-Owner review and signed-out/mobile checks are recorded in
-[launch readiness](../docs/launch-readiness.md). Tracked exports are ready for
-review, not proof that an organization avatar or social preview has been uploaded.
+## Owner-only upload
+
+After merge, an organization owner must open **Organization settings > Profile**
+and replace the avatar with `assets/avatar.png`, then inspect the circular crop
+at 32, 64, and 512 pixels. In this repository's **Settings > General > Social
+preview**, upload `assets/social-preview.png`. These UI steps cannot be proved
+by source control; tracked files are ready for upload, not evidence of a live
+replacement. Re-run signed-out desktop/mobile checks after both uploads.

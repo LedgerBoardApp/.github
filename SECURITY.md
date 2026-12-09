@@ -2,7 +2,7 @@
 
 The target repository's security policy is authoritative for supported versions,
 reporting channels, and response commitments. For LedgerBoard product vulnerabilities,
-follow the [product security policy](https://github.com/Ricky-G/ledgerboard/blob/main/SECURITY.md).
+follow the [product security policy](https://github.com/LedgerBoardApp/ledgerboard/blob/main/SECURITY.md).
 
 Do not open a public issue or discussion for a suspected vulnerability. Use the
 affected repository's **Security > Advisories > Report a vulnerability** flow.

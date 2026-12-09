@@ -4,11 +4,14 @@ This public repository contains the [organization overview](profile/README.md),
 [brand kit](assets/README.md), and default community guidance for LedgerBoardApp.
 It does not contain a copy of the product.
 
-The product currently lives at [Ricky-G/ledgerboard](https://github.com/Ricky-G/ledgerboard).
-The canonical website is [ledgerboard.app](https://ledgerboard.app), currently a
-landing page rather than the hosted web application.
+The product lives at
+[LedgerBoardApp/ledgerboard](https://github.com/LedgerBoardApp/ledgerboard).
+The Marketplace extension and self-contained web application at
+[ledgerboard.app](https://ledgerboard.app/) are available now. The production
+cutover passed against an exact deployed product revision; launch evidence is
+recorded in [launch readiness](docs/launch-readiness.md).
 Repository-specific policies take precedence over these organization defaults.
-See [launch readiness](docs/launch-readiness.md) for the gated transfer, domain,
+See [launch readiness](docs/launch-readiness.md) for the domain,
 profile settings, and owner-only recovery steps.
 
 ## Maintaining this repository
@@ -24,9 +27,11 @@ npm run check:links
 `npm test` checks Markdown references, alt text, public-copy privacy, SVG safety,
 export dimensions and reproducibility, and policy precedence. `check:links`
 additionally requests every public HTTPS link; network failures block validation.
-After editing SVG sources, run `npm run assets:export` and commit the exports.
-Rendering, domain ownership, and account settings still require the recorded
-owner checks; an HTTP success is not proof of ownership or visual correctness.
+After editing a tracked brand source or the export generator, run
+`npm run assets:export` and commit the source, SVG, and PNG changes together.
+Rendering, domain ownership, production smoke checks, and account settings still
+require the recorded owner checks; domain ownership alone is not proof that the
+web application is serving.
 
 No product release automation, Marketplace credentials, or organization secrets
 belong here. New workflows must use full-SHA Actions, read-only PR permissions,
