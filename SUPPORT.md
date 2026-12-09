@@ -1,9 +1,9 @@
 # Support
 
 For product bugs and focused feature requests use
-[LedgerBoard Issues](https://github.com/Ricky-G/ledgerboard/issues).
-For questions and examples use [Discussions](https://github.com/Ricky-G/ledgerboard/discussions).
-The [product support guide](https://github.com/Ricky-G/ledgerboard/blob/main/SUPPORT.md)
+[LedgerBoard Issues](https://github.com/LedgerBoardApp/ledgerboard/issues).
+For questions and examples use [Discussions](https://github.com/LedgerBoardApp/ledgerboard/discussions).
+The [product support guide](https://github.com/LedgerBoardApp/ledgerboard/blob/main/SUPPORT.md)
 takes precedence.
 
 Run **LedgerBoard: Validate Board Bundle** before reporting format problems.

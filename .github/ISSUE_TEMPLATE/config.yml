@@ -1,10 +1,10 @@
 blank_issues_enabled: true
 contact_links:
   - name: LedgerBoard product bugs and features
-    url: https://github.com/Ricky-G/ledgerboard/issues
+    url: https://github.com/LedgerBoardApp/ledgerboard/issues
     about: Use the product repository and its specific templates.
   - name: Questions and workflow ideas
-    url: https://github.com/Ricky-G/ledgerboard/discussions
+    url: https://github.com/LedgerBoardApp/ledgerboard/discussions
     about: Discuss usage without sharing private board data.
   - name: Security reporting policy
     url: https://github.com/LedgerBoardApp/.github/blob/main/SECURITY.md

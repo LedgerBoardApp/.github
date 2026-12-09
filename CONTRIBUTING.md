@@ -4,8 +4,8 @@ Thanks for improving LedgerBoard. First read the target repository's own
 contribution guide, testing standard, and pull request template. Repository-specific
 instructions are authoritative; these defaults do not replace stronger controls.
 
-For the product, use the [product contribution guide](https://github.com/Ricky-G/ledgerboard/blob/main/CONTRIBUTING.md)
-and [quality and security gates](https://github.com/Ricky-G/ledgerboard/blob/main/docs/pull-request-gates.md).
+For the product, use the [product contribution guide](https://github.com/LedgerBoardApp/ledgerboard/blob/main/CONTRIBUTING.md)
+and [quality and security gates](https://github.com/LedgerBoardApp/ledgerboard/blob/main/docs/pull-request-gates.md).
 Preserve full-SHA Actions, the `quality` gate, privacy scanning, independent review,
 coverage requirements, and protected Marketplace releases. Do not weaken tests or
 release controls to make a change pass.
